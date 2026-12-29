@@ -1,8 +1,10 @@
 # 📉 Customer Churn & Retention Analytics
 
-### Future Interns — Data Science & Analytics Internship | Task 2
+### Turning Customer Data into Actionable Retention Strategies
 
-[![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel) [![Formulas](https://img.shields.io/badge/Excel%20Formulas-Data%20Analysis-217346?style=flat-square)]() [![Dashboard](https://img.shields.io/badge/Dashboard-Customer%20Churn-0078D4?style=flat-square)]() [![Status](https://img.shields.io/badge/Status-Complete-success?style=flat-square)]()
+**Future Interns | Data Science & Analytics Internship | Task 2**
+
+[![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel) [![Data Analysis](https://img.shields.io/badge/Data%20Analysis-Customer%20Churn-blue?style=flat-square)]() [![Dashboard](https://img.shields.io/badge/Dashboard-Excel-orange?style=flat-square)]() [![Status](https://img.shields.io/badge/Status-Completed-success?style=flat-square)]()
 
 *Turning customer subscription data into a client-ready story of churn, retention, and customer behaviour.*
 
