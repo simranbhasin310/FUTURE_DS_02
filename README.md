@@ -96,16 +96,27 @@ The Excel workbook brings the analysis together into a business-focused view of 
 
 ---
 
-## 👤 Author
-
-**Simran Bhasin**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/simranbhasin310/) [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/simranbhasin310/)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:simranbhasin310@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=flat-square&logo=googlechrome&logoColor=white)](https://github.com/simranbhasin310/SimranBhasin310.github.io)
 
 ---
 
-*Submitted as part of the Future Interns Data Science & Analytics internship.*
+## 👩‍💻 Author
 
-⭐ *If you found this analysis useful, consider starring the repo!*
+<div align="center">
+
+**Simran Bhasin**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/simranbhasin310/) [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/simranbhasin310) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-gold?style=for-the-badge)](https://simranbhasin310.github.io/)
+
+</div>
+
+---
+
+<div align="center">
+
+*Thank you for exploring this project!*
+
+⭐ If you found this project valuable, consider giving the repository a star.
+
+*Developed as part of my learning journey in Data Science & Analytics.*
+
+</div>
