@@ -107,6 +107,8 @@ The Excel workbook brings the analysis together into a business-focused view of 
 
 **Simran Bhasin**
 
+BCA Graduate | Data Analyst | Data Science & Machine Learning
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/simranbhasin310/) [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/simranbhasin310) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-gold?style=for-the-badge)](https://simranbhasin310.github.io/)
 
 </div>
