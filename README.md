@@ -1,14 +1,14 @@
+<div align="center">
+
 # 📉 Customer Churn & Retention Analytics
 
 ### Turning Customer Data into Actionable Retention Strategies
 
 **Future Interns | Data Science & Analytics Internship | Task 2**
 
-[![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel) [![Data Analysis](https://img.shields.io/badge/Data%20Analysis-Customer%20Churn-blue?style=flat-square)]() [![Dashboard](https://img.shields.io/badge/Dashboard-Excel-orange?style=flat-square)]() [![Status](https://img.shields.io/badge/Status-Completed-success?style=flat-square)]()
+[![Excel](https://img.shields.io/badge/Tool-Microsoft%20Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel) [![Customer Churn](https://img.shields.io/badge/Domain-Customer%20Churn-blue?style=for-the-badge)](https://github.com/simranbhasin310/FUTURE_DS_02) [![Data Analysis](https://img.shields.io/badge/Focus-Data%20Analysis-orange?style=for-the-badge)](https://github.com/simranbhasin310/FUTURE_DS_02) [![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)]()
 
-*Turning customer subscription data into a client-ready story of churn, retention, and customer behaviour.*
-
----
+</div>
 
 ## 🎯 Objective
 
